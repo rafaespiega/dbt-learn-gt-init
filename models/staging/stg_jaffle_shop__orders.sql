@@ -4,4 +4,4 @@ SELECT
     order_date,
     status
 FROM
-    raw.jaffle_shop.orders
+    dbt-tutorial.jaffle_shop.orders
